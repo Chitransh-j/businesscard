@@ -1,12 +1,10 @@
-It's me, Stefan!
-
-# Usage
+# Chitransh's business card
 
 ```bash
-npx natterstefan
+npx chitranshjawere
 ```
 
 # Credit
 
-Forked from [@bitandbang](https://twitter.com/bitandbang/status/1075473070368919552)
-([repo](https://github.com/bnb/bitandbang)) via [@mxstbr](https://github.com/mxstbr/)
+Forked from [@natterstefan](https://github.com/natterstefan/businesscard), who forked it from
+[@bitandbang](https://github.com/bnb/bitandbang) via [@mxstbr](https://github.com/mxstbr/).
